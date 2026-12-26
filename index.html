@@ -129,4 +129,6 @@ new MutationObserver(lbl).observe(r,{attributes:true,attributeFilter:['lang']});
 function go(n,sc){a=Math.max(0,Math.min(t.length-1,n));t.forEach(function(x,i){x.classList.toggle('on',i===a)});if(sc){var f=function(){t[a].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})};f();clearTimeout(tm);tm=setTimeout(f,380)}}
 t.forEach(function(x,i){x.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches)go(i,false)});x.addEventListener('click',function(){go(i,true)})});
 
-document.querySelector('.gl').onclick=function(){go(a-1,true)};document.querySelector('.gr').onclick=function(){go(a+1,true)};k.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(a+1,true);e.preventDefault()}if(e.key==='ArrowLeft'){go(a-1,true);e.preventDefault()}});go(0,false)})();</script></body></html>
+document.querySelector('.gl').onclick=function(){go(a-1,true)};document.querySelector('.gr').onclick=function(){go(a+1,true)};k.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(a+1,true);e.preventDefault()}if(e.key==='ArrowLeft'){go(a-1,true);e.preventDefault()}});go(0,false)})();</script><p style="text-align:center;font-size:12px;opacity:.6"><a href="stats.html" style="color:inherit">Stats</a></p>
+<script data-goatcounter="https://MYCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
